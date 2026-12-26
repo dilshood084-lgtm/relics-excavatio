@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "relics_excavation",
+  "version": "${version}",
+  "name": "Relics Excavation",
+  "description": "Древние руины и черная археология",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.relics.RelicsExcavation"
+    ],
+    "client": [
+      "com.example.relics.RelicsExcavationClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

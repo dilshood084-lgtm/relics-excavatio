@@ -1,0 +1,20 @@
+{
+  "block.relics_excavation.restoration_table": "Restoration Table",
+  "item.relics_excavation.ancient_blade_fragment": "Ancient Blade Fragment",
+  "item.relics_excavation.golem_core_shard": "Golem Core Shard",
+  "item.relics_excavation.portal_shard": "Portal Shard",
+  "item.relics_excavation.echo_bell_fragment": "Echo Bell Fragment",
+  "item.relics_excavation.ancient_blade": "Ancient Blade",
+  "item.relics_excavation.golem_core": "Golem Core",
+  "item.relics_excavation.pocket_portal": "Pocket Portal",
+  "item.relics_excavation.echo_bell": "Echo Bell",
+  "itemGroup.relics_excavation": "Relics",
+  "message.relics_excavation.no_space": "Not enough space here",
+  "structure.relics_excavation.temple": "Found in: desert and jungle temples",
+  "structure.relics_excavation.stronghold": "Found in: strongholds",
+  "structure.relics_excavation.ancient_city": "Found in: ancient cities",
+  "structure.relics_excavation.bastion": "Found in: bastions",
+  "rarity.relics_excavation.uncommon": "Uncommon",
+  "rarity.relics_excavation.rare": "Rare",
+  "rarity.relics_excavation.epic": "Epic"
+}

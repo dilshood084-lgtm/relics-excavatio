@@ -1,0 +1,20 @@
+{
+  "block.relics_excavation.restoration_table": "Реставрационный стол",
+  "item.relics_excavation.ancient_blade_fragment": "Обломок древнего меча",
+  "item.relics_excavation.golem_core_shard": "Осколок ядра голема",
+  "item.relics_excavation.portal_shard": "Осколок портала",
+  "item.relics_excavation.echo_bell_fragment": "Фрагмент эхо-колокола",
+  "item.relics_excavation.ancient_blade": "Древний клинок",
+  "item.relics_excavation.golem_core": "Ядро голема",
+  "item.relics_excavation.pocket_portal": "Карманный портал",
+  "item.relics_excavation.echo_bell": "Эхо-колокол",
+  "itemGroup.relics_excavation": "Реликвии",
+  "message.relics_excavation.no_space": "Здесь не хватает места",
+  "structure.relics_excavation.temple": "Найдено в: храмах пустыни и джунглей",
+  "structure.relics_excavation.stronghold": "Найдено в: крепостях",
+  "structure.relics_excavation.ancient_city": "Найдено в: древних городах",
+  "structure.relics_excavation.bastion": "Найдено в: бастионах",
+  "rarity.relics_excavation.uncommon": "Необычный",
+  "rarity.relics_excavation.rare": "Редкий",
+  "rarity.relics_excavation.epic": "Эпический"
+}
